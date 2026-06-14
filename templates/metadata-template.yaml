@@ -1,0 +1,6 @@
+experiment: experiment-name
+prompt_version: vN
+model: model-identifier
+generation_id: gen-NNN
+date: YYYY-MM-DD
+status: success|failure|partial
